@@ -66,7 +66,7 @@ async function login() {
 <template>
     <div class="login-container">
         <form @submit.prevent="login">
-            <input v-model="username" placeholder="ユーザー名" />
+            <input v-model="username" placeholder="ユーザー名？" />
             <input v-model="password" type="password" placeholder="パスワード？" />
             <button type="submit">ログイン</button>
         </form>
